@@ -95,14 +95,6 @@ A command-line tool that splits local `.txt` notes into chunks, saves them in `i
 
 </div>
 
-## Contribution Activity
-
-<div align="center">
-
-<img alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=itsumarShabbir&bg_color=0b1120&color=22d3ee&line=7c8cff&point=eef2ff&area=true&area_color=22d3ee&hide_border=true">
-
-</div>
-
 ---
 
 <div align="center">
